@@ -1,12 +1,12 @@
 import type { Restaurant, Category } from '@/lib/types';
-import { Pizza, Sushi, Soup, VenetianMask, UtensilsCross, Coffee } from 'lucide-react';
+import { Pizza, Fish, Soup, VenetianMask, UtensilsCrossed, Coffee } from 'lucide-react';
 
 export const categories: Category[] = [
   { name: 'Pizza', icon: Pizza },
-  { name: 'Sushi', icon: Sushi },
+  { name: 'Sushi', icon: Fish },
   { name: 'Italian', icon: VenetianMask },
   { name: 'Indian', icon: Soup },
-  { name: 'Mexican', icon: UtensilsCross },
+  { name: 'Mexican', icon: UtensilsCrossed },
   { name: 'Café', icon: Coffee },
 ];
 
