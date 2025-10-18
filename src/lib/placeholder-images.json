@@ -37,6 +37,30 @@
       "imageHint": "cozy cafe"
     },
     {
+      "id": "restaurant-thai-1",
+      "description": "Modern Thai restaurant interior",
+      "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c7b20ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai restaurant"
+    },
+    {
+      "id": "restaurant-chinese-1",
+      "description": "Traditional Chinese eatery with lanterns",
+      "imageUrl": "https://images.unsplash.com/photo-1579210793674-510c433a7584?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGluZXNlJTIwZWF0ZXJ5fGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chinese eatery"
+    },
+    {
+      "id": "restaurant-greek-1",
+      "description": "A bright Greek taverna with blue and white decor",
+      "imageUrl": "https://images.unsplash.com/photo-1588691515569-8ce5a1e7a021?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncWVlayUyMHRhdmVybmF8ZW58MHx8fHwxNzYwOTg2MTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greek taverna"
+    },
+    {
+      "id": "restaurant-vegan-1",
+      "description": "A modern vegan cafe with lots of plants",
+      "imageUrl": "https://images.unsplash.com/photo-1507048331168-32104c9f1874?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdhbiUyMGNhZmV8ZW58MHx8fHwxNzYwOTg2MTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegan cafe"
+    },
+    {
       "id": "food-pizza-margherita",
       "description": "A classic Margherita pizza with fresh basil",
       "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -107,6 +131,54 @@
       "description": "A cup of coffee with latte art",
       "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "coffee latte"
+    },
+    {
+      "id": "food-pad-thai",
+      "description": "A bowl of pad thai noodles with shrimp",
+      "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf87d129f11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pad thai"
+    },
+    {
+      "id": "food-green-curry",
+      "description": "A bowl of spicy Thai green curry",
+      "imageUrl": "https://images.unsplash.com/photo-1626082933996-78b1d34f0e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai green curry"
+    },
+    {
+      "id": "food-sweet-sour",
+      "description": "Sweet and sour chicken with vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1614532840598-f89155700f5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzd2VldCUyMHNvdXIlMjBjaGlja2VufGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sweet sour chicken"
+    },
+    {
+      "id": "food-spring-rolls",
+      "description": "Crispy vegetable spring rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1585238342070-61e1e768b1ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdldGFibGUlMjBzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegetable spring rolls"
+    },
+    {
+      "id": "food-gyro",
+      "description": "A delicious gyro wrap with tzatziki sauce",
+      "imageUrl": "https://images.unsplash.com/photo-1629562719597-51c6f5622a52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneXJvJTIwd3JhcHxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gyro wrap"
+    },
+    {
+      "id": "food-greek-salad",
+      "description": "A fresh Greek salad with feta cheese",
+      "imageUrl": "https://images.unsplash.com/photo-1505253716362-afb542cabc80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncWVlayUyMHNhbGFkfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "greek salad"
+    },
+    {
+      "id": "food-quinoa-bowl",
+      "description": "A healthy quinoa bowl with vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWlub2ElMjBib3dsfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quinoa bowl"
+    },
+    {
+      "id": "food-lentil-soup",
+      "description": "A bowl of hearty lentil soup",
+      "imageUrl": "https://images.unsplash.com/photo-1620058197940-27985392d46e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZW50aWwlMjBzb3VwfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lentil soup"
     },
     {
       "id": "user-avatar-1",

@@ -1,5 +1,5 @@
 import type { Restaurant, Category } from '@/lib/types';
-import { Pizza, Fish, Soup, VenetianMask, UtensilsCrossed, Coffee } from 'lucide-react';
+import { Pizza, Fish, Soup, VenetianMask, UtensilsCrossed, Coffee, Leaf, Salad, Utensils } from 'lucide-react';
 import { PlaceHolderImages } from './placeholder-images';
 
 const getImage = (id: string) => {
@@ -19,6 +19,10 @@ export const categories: Category[] = [
   { name: 'Indian', icon: Soup },
   { name: 'Mexican', icon: UtensilsCrossed },
   { name: 'Café', icon: Coffee },
+  { name: 'Thai', icon: Utensils },
+  { name: 'Chinese', icon: Utensils },
+  { name: 'Greek', icon: Salad },
+  { name: 'Vegan', icon: Leaf },
 ];
 
 export const restaurants: Restaurant[] = [
@@ -181,6 +185,114 @@ export const restaurants: Restaurant[] = [
         price: 3.5,
         imageUrl: getImage('food-croissant'),
         imageHint: 'butter croissant',
+      },
+    ],
+  },
+  {
+    id: 'thai-bloom',
+    name: 'Thai Bloom',
+    categories: ['Thai'],
+    rating: 4.6,
+    deliveryTime: 35,
+    imageUrl: getImage('restaurant-thai-1'),
+    imageHint: 'thai restaurant',
+    menu: [
+      {
+        id: 'pad-thai',
+        name: 'Pad Thai',
+        description: 'Stir-fried rice noodles with shrimp, tofu, peanuts, and lime.',
+        price: 13.99,
+        imageUrl: getImage('food-pad-thai'),
+        imageHint: 'pad thai',
+      },
+      {
+        id: 'green-curry',
+        name: 'Green Curry',
+        description: 'Spicy green curry with chicken, bamboo shoots, and basil.',
+        price: 14.50,
+        imageUrl: getImage('food-green-curry'),
+        imageHint: 'thai green curry',
+      },
+    ],
+  },
+  {
+    id: 'golden-wok',
+    name: 'Golden Wok',
+    categories: ['Chinese'],
+    rating: 4.3,
+    deliveryTime: 30,
+    imageUrl: getImage('restaurant-chinese-1'),
+    imageHint: 'chinese eatery',
+    menu: [
+      {
+        id: 'sweet-sour-chicken',
+        name: 'Sweet & Sour Chicken',
+        description: 'Crispy chicken pieces tossed in a sweet and tangy sauce.',
+        price: 12.99,
+        imageUrl: getImage('food-sweet-sour'),
+        imageHint: 'sweet sour chicken',
+      },
+      {
+        id: 'veggie-spring-rolls',
+        name: 'Veggie Spring Rolls',
+        description: 'Four crispy spring rolls filled with fresh vegetables.',
+        price: 6.50,
+        imageUrl: getImage('food-spring-rolls'),
+        imageHint: 'vegetable spring rolls',
+      },
+    ],
+  },
+  {
+    id: 'olympus-grill',
+    name: 'Olympus Grill',
+    categories: ['Greek', 'Mediterranean'],
+    rating: 4.7,
+    deliveryTime: 25,
+    imageUrl: getImage('restaurant-greek-1'),
+    imageHint: 'greek taverna',
+    menu: [
+      {
+        id: 'gyro-wrap',
+        name: 'Gyro Wrap',
+        description: 'Warm pita filled with seasoned lamb, tzatziki, and fresh veggies.',
+        price: 10.99,
+        imageUrl: getImage('food-gyro'),
+        imageHint: 'gyro wrap',
+      },
+      {
+        id: 'greek-salad',
+        name: 'Classic Greek Salad',
+        description: 'Cucumbers, tomatoes, olives, and feta cheese with a lemon-herb vinaigrette.',
+        price: 8.99,
+        imageUrl: getImage('food-greek-salad'),
+        imageHint: 'greek salad',
+      },
+    ],
+  },
+  {
+    id: 'green-sprout',
+    name: 'Green Sprout',
+    categories: ['Vegan', 'Vegetarian', 'Healthy'],
+    rating: 4.8,
+    deliveryTime: 30,
+    imageUrl: getImage('restaurant-vegan-1'),
+    imageHint: 'vegan cafe',
+    menu: [
+      {
+        id: 'quinoa-bowl',
+        name: 'Quinoa Power Bowl',
+        description: 'Quinoa topped with roasted sweet potatoes, avocado, and a tahini dressing.',
+        price: 13.50,
+        imageUrl: getImage('food-quinoa-bowl'),
+        imageHint: 'quinoa bowl',
+      },
+      {
+        id: 'lentil-soup',
+        name: 'Hearty Lentil Soup',
+        description: 'A warm and comforting soup made with red lentils and vegetables.',
+        price: 7.50,
+        imageUrl: getImage('food-lentil-soup'),
+        imageHint: 'lentil soup',
       },
     ],
   },
