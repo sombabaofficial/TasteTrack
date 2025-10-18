@@ -23,6 +23,7 @@ export const categories: Category[] = [
   { name: 'Chinese', icon: Utensils },
   { name: 'Greek', icon: Salad },
   { name: 'Vegan', icon: Leaf },
+  { name: 'Tea', icon: Coffee },
 ];
 
 export const restaurants: Restaurant[] = [
@@ -293,6 +294,33 @@ export const restaurants: Restaurant[] = [
         price: 7.50,
         imageUrl: getImage('food-lentil-soup'),
         imageHint: 'lentil soup',
+      },
+    ],
+  },
+  {
+    id: 'chai-center',
+    name: 'Chai Center',
+    categories: ['Tea', 'Indian', 'Snacks'],
+    rating: 4.9,
+    deliveryTime: 15,
+    imageUrl: getImage('restaurant-chai-1'),
+    imageHint: 'tea shop',
+    menu: [
+      {
+        id: 'masala-chai',
+        name: 'Masala Chai',
+        description: 'Aromatic and spiced tea made with a blend of Indian spices.',
+        price: 3.00,
+        imageUrl: getImage('food-masala-chai'),
+        imageHint: 'masala chai',
+      },
+      {
+        id: 'chai-samosa',
+        name: 'Samosa',
+        description: 'Crispy pastry filled with spiced potatoes and peas, perfect with chai.',
+        price: 2.50,
+        imageUrl: getImage('food-samosa-chai'),
+        imageHint: 'samosa snack'
       },
     ],
   },

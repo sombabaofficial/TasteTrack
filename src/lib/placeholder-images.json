@@ -61,6 +61,12 @@
       "imageHint": "vegan cafe"
     },
     {
+      "id": "restaurant-chai-1",
+      "description": "An Indian tea shop with a warm ambiance",
+      "imageUrl": "https://images.unsplash.com/photo-1573133962281-2c93dcb4f88b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWEtJTIwc2hvcHxlbnwwfHx8fDE3NjEwMDQzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea shop"
+    },
+    {
       "id": "food-pizza-margherita",
       "description": "A classic Margherita pizza with fresh basil",
       "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -179,6 +185,18 @@
       "description": "A bowl of hearty lentil soup",
       "imageUrl": "https://images.unsplash.com/photo-1620058197940-27985392d46e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZW50aWwlMjBzb3VwfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lentil soup"
+    },
+    {
+      "id": "food-masala-chai",
+      "description": "A cup of authentic masala chai",
+      "imageUrl": "https://images.unsplash.com/photo-1576092762264-b4a0210f6947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MTAwNDM2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "masala chai"
+    },
+    {
+      "id": "food-samosa-chai",
+      "description": "A samosa snack served with tea",
+      "imageUrl": "https://images.unsplash.com/photo-1631449839421-a2d0b5711252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYW1vc2ElMjBzbmFja3xlbnwwfHx8fDE3NjEwMDQzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samosa snack"
     },
     {
       "id": "user-avatar-1",
