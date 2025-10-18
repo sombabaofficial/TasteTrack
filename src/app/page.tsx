@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { categories, restaurants } from '@/lib/data';
-import { Search, MapPin } from 'lucide-react';
+import { Search } from 'lucide-react';
 import RestaurantCard from '@/components/restaurant-card';
 import AiRecommendations from '@/components/ai-recommendations';
 
@@ -16,18 +16,16 @@ export default function Home() {
           <p className="mt-4 text-lg md:text-xl text-muted-foreground">
             From local gems to national favorites, we've got you covered.
           </p>
-          <div className="mt-8 max-w-2xl mx-auto flex flex-col sm:flex-row gap-4">
+          <div className="mt-8 max-w-lg mx-auto flex gap-4">
             <div className="flex-1 relative">
-              <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
               <Input
-                placeholder="Enter your delivery address"
-                className="pl-10 h-12 text-base"
-                defaultValue="New York, USA"
+                placeholder="Search for food..."
+                className="pl-10 h-12 text-base w-full"
               />
             </div>
             <Button size="lg" className="h-12 text-base">
-              <Search className="mr-2 h-5 w-5" />
-              Find Food
+              Search
             </Button>
           </div>
         </div>
