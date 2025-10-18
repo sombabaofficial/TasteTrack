@@ -113,6 +113,24 @@
       "description": "Avatar for a user",
       "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "person portrait"
+    },
+    {
+      "id": "restaurant-himalayan-1",
+      "description": "A cozy restaurant with himalayan decor",
+      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWEtY2hhaS1yZXN0YXVyYW50fGVufDB8fHx8MTc2MTgxMjgxOXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "himalayan restaurant"
+    },
+    {
+      "id": "food-momos-1",
+      "description": "A plate of steamed dumplings (momos)",
+      "imageUrl": "https://images.unsplash.com/photo-1668313493863-4b0805c5332c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb21vcyUyMGR1bXBsaW5nc3xlbnwwfHx8fDE3NjE4MTI4MTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "steamed momos"
+    },
+    {
+      "id": "food-tea-1",
+      "description": "A cup of hot masala chai",
+      "imageUrl": "https://images.unsplash.com/photo-1563805211993-9031c6a307c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGFJTIwY2hhaXxlbnwwfHx8fDE3NjE4MTI4MTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "masala chai"
     }
   ]
 }

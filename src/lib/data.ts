@@ -24,6 +24,7 @@ export const categories: Category[] = [
   { name: 'Greek', icon: Salad },
   { name: 'Vegan', icon: Leaf },
   { name: 'Tea', icon: Coffee },
+  { name: 'Dumplings', icon: Utensils },
 ];
 
 export const restaurants: Restaurant[] = [
@@ -186,6 +187,33 @@ export const restaurants: Restaurant[] = [
         price: 14.50,
         imageUrl: getImage('food-green-curry'),
         imageHint: 'thai green curry',
+      },
+    ],
+  },
+  {
+    id: 'himalayan-dumplings',
+    name: 'Himalayan Dumplings &amp; Tea',
+    categories: ['Dumplings', 'Tea', 'Nepalese'],
+    rating: 4.8,
+    deliveryTime: 30,
+    imageUrl: getImage('restaurant-himalayan-1'),
+    imageHint: 'himalayan restaurant',
+    menu: [
+      {
+        id: 'steamed-momos',
+        name: 'Steamed Chicken Momos',
+        description: '8 pieces of delicate dumplings filled with seasoned ground chicken.',
+        price: 10.99,
+        imageUrl: getImage('food-momos-1'),
+        imageHint: 'steamed momos',
+      },
+      {
+        id: 'masala-chai',
+        name: 'Masala Chai',
+        description: 'Aromatic and spiced tea brewed with milk and a blend of spices.',
+        price: 3.99,
+        imageUrl: getImage('food-tea-1'),
+        imageHint: 'masala chai',
       },
     ],
   },
