@@ -4,8 +4,10 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function ProfilePage() {
+  const avatarImage = PlaceHolderImages.find(p => p.id === 'user-avatar-1')?.imageUrl ?? "https://picsum.photos/seed/uavatar1/100/100";
   return (
     <div className="container mx-auto px-4 md:px-6 py-12">
       <h1 className="text-4xl font-headline font-bold mb-8">My Profile</h1>
@@ -14,7 +16,7 @@ export default function ProfilePage() {
           <Card>
             <CardHeader className="items-center text-center">
               <Avatar className="h-24 w-24 mb-4">
-                <AvatarImage src="https://picsum.photos/seed/uavatar1/100/100" data-ai-hint="person portrait" />
+                <AvatarImage src={avatarImage} data-ai-hint="person portrait" />
                 <AvatarFallback>JD</AvatarFallback>
               </Avatar>
               <CardTitle className="text-2xl font-headline">John Doe</CardTitle>

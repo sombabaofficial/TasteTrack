@@ -1,5 +1,16 @@
 import type { Restaurant, Category } from '@/lib/types';
 import { Pizza, Fish, Soup, VenetianMask, UtensilsCrossed, Coffee } from 'lucide-react';
+import { PlaceHolderImages } from './placeholder-images';
+
+const getImage = (id: string) => {
+    const image = PlaceHolderImages.find((img) => img.id === id);
+    if (!image) {
+        console.warn(`Image with id "${id}" not found. Using default placeholder.`);
+        return 'https://placehold.co/600x400';
+    }
+    return image.imageUrl;
+};
+
 
 export const categories: Category[] = [
   { name: 'Pizza', icon: Pizza },
@@ -17,7 +28,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Pizza', 'Italian'],
     rating: 4.5,
     deliveryTime: 25,
-    imageUrl: 'https://picsum.photos/seed/rpizza1/600/400',
+    imageUrl: getImage('restaurant-pizza-1'),
     imageHint: 'pizza restaurant',
     menu: [
       {
@@ -25,7 +36,7 @@ export const restaurants: Restaurant[] = [
         name: 'Margherita Pizza',
         description: 'Classic delight with 100% real mozzarella cheese',
         price: 9.99,
-        imageUrl: 'https://picsum.photos/seed/fmargherita/400/400',
+        imageUrl: getImage('food-pizza-margherita'),
         imageHint: 'margherita pizza',
       },
       {
@@ -33,7 +44,7 @@ export const restaurants: Restaurant[] = [
         name: 'Pepperoni Pizza',
         description: 'A classic with spicy pepperoni and mozzarella cheese.',
         price: 11.99,
-        imageUrl: 'https://picsum.photos/seed/fpepperoni/400/400',
+        imageUrl: getImage('food-pizza-pepperoni'),
         imageHint: 'pepperoni pizza',
       },
     ],
@@ -44,7 +55,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Sushi', 'Japanese'],
     rating: 4.8,
     deliveryTime: 35,
-    imageUrl: 'https://picsum.photos/seed/rsushi1/600/400',
+    imageUrl: getImage('restaurant-sushi-1'),
     imageHint: 'sushi bar',
     menu: [
       {
@@ -52,7 +63,7 @@ export const restaurants: Restaurant[] = [
         name: 'Sushi Combo',
         description: 'An assortment of fresh nigiri and maki rolls.',
         price: 22.5,
-        imageUrl: 'https://picsum.photos/seed/fsushiroll/400/400',
+        imageUrl: getImage('food-sushi-roll'),
         imageHint: 'sushi rolls',
       },
       {
@@ -60,7 +71,7 @@ export const restaurants: Restaurant[] = [
         name: 'Salmon Sashimi',
         description: '5 pieces of premium, melt-in-your-mouth salmon.',
         price: 15.0,
-        imageUrl: 'https://picsum.photos/seed/fsashimi/400/400',
+        imageUrl: getImage('food-sashimi'),
         imageHint: 'salmon sashimi',
       },
     ],
@@ -71,7 +82,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Burgers', 'American'],
     rating: 4.2,
     deliveryTime: 20,
-    imageUrl: 'https://picsum.photos/seed/rburger1/600/400',
+    imageUrl: getImage('restaurant-burger-1'),
     imageHint: 'burger diner',
     menu: [
       {
@@ -79,7 +90,7 @@ export const restaurants: Restaurant[] = [
         name: 'Classic Cheeseburger',
         description: 'Juicy beef patty with cheddar cheese, lettuce, and tomato.',
         price: 8.99,
-        imageUrl: 'https://picsum.photos/seed/fcheeseburger/400/400',
+        imageUrl: getImage('food-cheeseburger'),
         imageHint: 'cheeseburger fries',
       },
       {
@@ -87,7 +98,7 @@ export const restaurants: Restaurant[] = [
         name: 'Veggie Delight Burger',
         description: 'A delicious patty made from fresh vegetables and spices.',
         price: 9.49,
-        imageUrl: 'https://picsum.photos/seed/fveggieburger/400/400',
+        imageUrl: getImage('food-veggie-burger'),
         imageHint: 'veggie burger',
       },
     ],
@@ -98,7 +109,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Indian'],
     rating: 4.7,
     deliveryTime: 40,
-    imageUrl: 'https://picsum.photos/seed/rindian1/600/400',
+    imageUrl: getImage('restaurant-indian-1'),
     imageHint: 'indian restaurant',
     menu: [
       {
@@ -106,7 +117,7 @@ export const restaurants: Restaurant[] = [
         name: 'Butter Chicken',
         description: 'Tender chicken in a creamy, spiced tomato sauce.',
         price: 14.99,
-        imageUrl: 'https://picsum.photos/seed/fbutterchicken/400/400',
+        imageUrl: getImage('food-butter-chicken'),
         imageHint: 'butter chicken',
       },
       {
@@ -114,7 +125,7 @@ export const restaurants: Restaurant[] = [
         name: 'Samosa Duo',
         description: 'Two crispy pastries filled with spiced potatoes and peas.',
         price: 5.99,
-        imageUrl: 'https://picsum.photos/seed/fsamosa/400/400',
+        imageUrl: getImage('food-samosa'),
         imageHint: 'vegetable samosas',
       },
     ],
@@ -125,7 +136,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Mexican'],
     rating: 4.4,
     deliveryTime: 30,
-    imageUrl: 'https://picsum.photos/seed/rmexican1/600/400',
+    imageUrl: getImage('restaurant-mexican-1'),
     imageHint: 'mexican restaurant',
     menu: [
       {
@@ -133,7 +144,7 @@ export const restaurants: Restaurant[] = [
         name: 'Carne Asada Tacos',
         description: 'Three grilled steak tacos on corn tortillas with salsa.',
         price: 12.99,
-        imageUrl: 'https://picsum.photos/seed/ftacos/400/400',
+        imageUrl: getImage('food-tacos'),
         imageHint: 'beef tacos',
       },
       {
@@ -141,7 +152,7 @@ export const restaurants: Restaurant[] = [
         name: 'Grande Burrito',
         description: 'A large burrito with your choice of filling, rice, and beans.',
         price: 11.5,
-        imageUrl: 'https://picsum.photos/seed/fburrito/400/400',
+        imageUrl: getImage('food-burrito'),
         imageHint: 'chicken burrito',
       },
     ],
@@ -152,7 +163,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Café', 'Bakery'],
     rating: 4.9,
     deliveryTime: 15,
-    imageUrl: 'https://picsum.photos/seed/rcafe1/600/400',
+    imageUrl: getImage('restaurant-cafe-1'),
     imageHint: 'cozy cafe',
     menu: [
       {
@@ -160,7 +171,7 @@ export const restaurants: Restaurant[] = [
         name: 'Artisan Latte',
         description: 'Expertly crafted espresso with steamed milk and foam art.',
         price: 4.5,
-        imageUrl: 'https://picsum.photos/seed/flatte/400/400',
+        imageUrl: getImage('food-latte'),
         imageHint: 'coffee latte',
       },
       {
@@ -168,7 +179,7 @@ export const restaurants: Restaurant[] = [
         name: 'Butter Croissant',
         description: 'Flaky, buttery, and freshly baked throughout the day.',
         price: 3.5,
-        imageUrl: 'https://picsum.photos/seed/fcroissant/400/400',
+        imageUrl: getImage('food-croissant'),
         imageHint: 'butter croissant',
       },
     ],
