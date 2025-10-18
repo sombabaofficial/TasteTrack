@@ -1,3 +1,6 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
@@ -6,7 +9,12 @@ import { Button } from '@/components/ui/button';
 import { CreditCard, Lock } from 'lucide-react';
 
 export default function CheckoutPage() {
-  const orderId = Math.random().toString(36).substr(2, 9);
+  const [orderId, setOrderId] = useState('');
+
+  useEffect(() => {
+    // Generate orderId only on the client-side to prevent hydration mismatch
+    setOrderId(Math.random().toString(36).substr(2, 9));
+  }, []);
   
   return (
     <div className="container mx-auto px-4 md:px-6 py-12 max-w-2xl">
@@ -61,8 +69,12 @@ export default function CheckoutPage() {
           </div>
         </CardContent>
         <CardFooter>
-          <Button asChild size="lg" className="w-full">
-            <Link href={`/orders/${orderId}`}>Pay $XX.XX</Link>
+          <Button asChild size="lg" className="w-full" disabled={!orderId}>
+            {orderId ? (
+              <Link href={`/orders/${orderId}`}>Pay $XX.XX</Link>
+            ) : (
+              <span>Loading...</span>
+            )}
           </Button>
         </CardFooter>
       </Card>
