@@ -25,12 +25,6 @@
       "imageHint": "indian restaurant"
     },
     {
-      "id": "restaurant-mexican-1",
-      "description": "A festive Mexican restaurant with outdoor seating",
-      "imageUrl": "https://images.unsplash.com/photo-1570466236178-5d23500331a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZXhpY2FuJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3NjEwMTE2NTh8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "mexican restaurant"
-    },
-    {
       "id": "restaurant-cafe-1",
       "description": "A cozy cafe with pastries and coffee",
       "imageUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3p5JTIwY2FmZXxlbnwwfHx8fDE3NjEwMTE2NTh8MA&ixlib=rb-4.0.3&q=80&w=1080",
@@ -41,30 +35,6 @@
       "description": "Modern Thai restaurant interior",
       "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c7b20ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "thai restaurant"
-    },
-    {
-      "id": "restaurant-chinese-1",
-      "description": "Traditional Chinese eatery with lanterns",
-      "imageUrl": "https://images.unsplash.com/photo-1579210793674-510c433a7584?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGluZXNlJTIwZWF0ZXJ5fGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "chinese eatery"
-    },
-    {
-      "id": "restaurant-greek-1",
-      "description": "A bright Greek taverna with blue and white decor",
-      "imageUrl": "https://images.unsplash.com/photo-1588691515569-8ce5a1e7a021?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncWVlayUyMHRhdmVybmF8ZW58MHx8fHwxNzYwOTg2MTgzfDA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "greek taverna"
-    },
-    {
-      "id": "restaurant-vegan-1",
-      "description": "A modern vegan cafe with lots of plants",
-      "imageUrl": "https://images.unsplash.com/photo-1507048331168-32104c9f1874?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdhbiUyMGNhZmV8ZW58MHx8fHwxNzYwOTg2MTgzfDA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "vegan cafe"
-    },
-    {
-      "id": "restaurant-chai-1",
-      "description": "An Indian tea shop with a warm ambiance",
-      "imageUrl": "https://images.unsplash.com/photo-1573133962281-2c93dcb4f88b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWEtJTIwc2hvcHxlbnwwfHx8fDE3NjEwMDQzNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "tea shop"
     },
     {
       "id": "food-pizza-margherita",
@@ -115,18 +85,6 @@
       "imageHint": "vegetable samosas"
     },
     {
-      "id": "food-tacos",
-      "description": "A set of three beef tacos with salsa",
-      "imageUrl": "https://images.unsplash.com/photo-1645083031812-d4a06a48b4d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWVmJTIwdGFjb3N8ZW58MHx8fHwxNzYwNzQ2NDY2fDA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "beef tacos"
-    },
-    {
-      "id": "food-burrito",
-      "description": "A large chicken burrito wrapped in a tortilla",
-      "imageUrl": "https://images.unsplash.com/photo-1611699363917-71e903ed1a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwYnVycml0b3xlbnwwfHx8fDE3NjA3NDkwNzR8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "chicken burrito"
-    },
-    {
       "id": "food-croissant",
       "description": "A flaky butter croissant",
       "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib=rb-4.0.3&q=80&w=1080",
@@ -149,54 +107,6 @@
       "description": "A bowl of spicy Thai green curry",
       "imageUrl": "https://images.unsplash.com/photo-1626082933996-78b1d34f0e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "thai green curry"
-    },
-    {
-      "id": "food-sweet-sour",
-      "description": "Sweet and sour chicken with vegetables",
-      "imageUrl": "https://images.unsplash.com/photo-1614532840598-f89155700f5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzd2VldCUyMHNvdXIlMjBjaGlja2VufGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "sweet sour chicken"
-    },
-    {
-      "id": "food-spring-rolls",
-      "description": "Crispy vegetable spring rolls",
-      "imageUrl": "https://images.unsplash.com/photo-1585238342070-61e1e768b1ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdldGFibGUlMjBzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "vegetable spring rolls"
-    },
-    {
-      "id": "food-gyro",
-      "description": "A delicious gyro wrap with tzatziki sauce",
-      "imageUrl": "https://images.unsplash.com/photo-1629562719597-51c6f5622a52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneXJvJTIwd3JhcHxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "gyro wrap"
-    },
-    {
-      "id": "food-greek-salad",
-      "description": "A fresh Greek salad with feta cheese",
-      "imageUrl": "https://images.unsplash.com/photo-1505253716362-afb542cabc80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncWVlayUyMHNhbGFkfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "greek salad"
-    },
-    {
-      "id": "food-quinoa-bowl",
-      "description": "A healthy quinoa bowl with vegetables",
-      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWlub2ElMjBib3dsfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "quinoa bowl"
-    },
-    {
-      "id": "food-lentil-soup",
-      "description": "A bowl of hearty lentil soup",
-      "imageUrl": "https://images.unsplash.com/photo-1620058197940-27985392d46e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZW50aWwlMjBzb3VwfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "lentil soup"
-    },
-    {
-      "id": "food-masala-chai",
-      "description": "A cup of authentic masala chai",
-      "imageUrl": "https://images.unsplash.com/photo-1576092762264-b4a0210f6947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MTAwNDM2NHww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "masala chai"
-    },
-    {
-      "id": "food-samosa-chai",
-      "description": "A samosa snack served with tea",
-      "imageUrl": "https://images.unsplash.com/photo-1631449839421-a2d0b5711252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYW1vc2ElMjBzbmFja3xlbnwwfHx8fDE3NjEwMDQzNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "samosa snack"
     },
     {
       "id": "user-avatar-1",
