@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "restaurant-pizza-1",
+      "description": "A vibrant pizza restaurant with a brick oven",
+      "imageUrl": "https://images.unsplash.com/photo-1494346480775-936a9f0d0877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwaXp6YSUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzYwNzU3MjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizza restaurant"
+    },
+    {
+      "id": "restaurant-sushi-1",
+      "description": "A modern sushi bar with elegant decor",
+      "imageUrl": "https://images.unsplash.com/photo-1502364271109-0a9a75a2a9df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXNoaSUyMGJhcnxlbnwwfHx8fDE3NjA3NDQ4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi bar"
+    },
+    {
+      "id": "restaurant-burger-1",
+      "description": "A classic American diner serving burgers",
+      "imageUrl": "https://images.unsplash.com/photo-1679344600845-410685891214?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXJnZXIlMjBkaW5lcnxlbnwwfHx8fDE3NjA3NzI1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "burger diner"
+    },
+    {
+      "id": "restaurant-indian-1",
+      "description": "An authentic Indian restaurant with colorful spices",
+      "imageUrl": "https://images.unsplash.com/photo-1536305030588-45dc07a2a372?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc2MDczNTkzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian restaurant"
+    },
+    {
+      "id": "restaurant-mexican-1",
+      "description": "A festive Mexican restaurant with outdoor seating",
+      "imageUrl": "https://images.unsplash.com/photo-1483648969698-5e7dcaa3444f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZXhpY2FuJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3NjA3NzA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican restaurant"
+    },
+    {
+      "id": "restaurant-cafe-1",
+      "description": "A cozy cafe with pastries and coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1516832779604-54bee05bbc95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3p5JTIwY2FmZXxlbnwwfHx8fDE3NjA3MzM2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy cafe"
+    },
+    {
+      "id": "food-pizza-margherita",
+      "description": "A classic Margherita pizza with fresh basil",
+      "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "food-pizza-pepperoni",
+      "description": "A pepperoni pizza with melted cheese",
+      "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3NjA3MzU5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "food-sushi-roll",
+      "description": "A platter of assorted sushi rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1582450871972-ab5ca641643d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHJvbGxzfGVufDB8fHx8MTc2MDc0NDA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi rolls"
+    },
+    {
+      "id": "food-sashimi",
+      "description": "Fresh salmon sashimi slices",
+      "imageUrl": "https://images.unsplash.com/photo-1633478107585-a8447cd61135?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYWxtb24lMjBzYXNoaW1pfGVufDB8fHx8MTc2MDgwMjAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salmon sashimi"
+    },
+    {
+      "id": "food-cheeseburger",
+      "description": "A juicy cheeseburger with fries",
+      "imageUrl": "https://images.unsplash.com/photo-1586540480250-e3a0717298b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2VidXJnZXIlMjBmcmllc3xlbnwwfHx8fDE3NjA3NDQ4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger fries"
+    },
+    {
+      "id": "food-veggie-burger",
+      "description": "A healthy veggie burger on a whole wheat bun",
+      "imageUrl": "https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2ZWdnaWUlMjBidXJnZXJ8ZW58MHx8fHwxNzYwNzcyMTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veggie burger"
+    },
+    {
+      "id": "food-butter-chicken",
+      "description": "Creamy Indian butter chicken with naan bread",
+      "imageUrl": "https://images.unsplash.com/photo-1714799263303-29e7d638578a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXR0ZXIlMjBjaGlja2VufGVufDB8fHx8MTc2MDc3MjUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter chicken"
+    },
+    {
+      "id": "food-samosa",
+      "description": "Crispy vegetable samosas with chutney",
+      "imageUrl": "https://images.unsplash.com/photo-1549223672-c262a3763aab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWdldGFibGUlMjBzYW1vc2FzfGVufDB8fHx8MTc2MDgwMjAyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegetable samosas"
+    },
+    {
+      "id": "food-tacos",
+      "description": "A set of three beef tacos with salsa",
+      "imageUrl": "https://images.unsplash.com/photo-1645083031812-d4a06a48b4d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWVmJTIwdGFjb3N8ZW58MHx8fHwxNzYwNzQ2NDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef tacos"
+    },
+    {
+      "id": "food-burrito",
+      "description": "A large chicken burrito wrapped in a tortilla",
+      "imageUrl": "https://images.unsplash.com/photo-1611699363917-71e903ed1a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwYnVycml0b3xlbnwwfHx8fDE3NjA3NDkwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken burrito"
+    },
+    {
+      "id": "food-croissant",
+      "description": "A flaky butter croissant",
+      "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter croissant"
+    },
+    {
+      "id": "food-latte",
+      "description": "A cup of coffee with latte art",
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee latte"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a user",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
