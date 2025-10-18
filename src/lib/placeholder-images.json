@@ -115,22 +115,52 @@
       "imageHint": "person portrait"
     },
     {
-      "id": "restaurant-himalayan-1",
-      "description": "A cozy restaurant with himalayan decor",
-      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWEtY2hhaS1yZXN0YXVyYW50fGVufDB8fHx8MTc2MTgxMjgxOXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "id": "restaurant-chai-1",
+      "description": "A modern, bright tea shop with comfortable seating.",
+      "imageUrl": "https://images.unsplash.com/photo-1563805211993-9031c6a307c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGFJTIwY2hhaXxlbnwwfHx8fDE3NjE4MTQ3Njd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "tea shop"
+    },
+    {
+      "id": "food-chai-masala",
+      "description": "A close-up of a cup of hot masala chai.",
+      "imageUrl": "https://images.unsplash.com/photo-1596700318335-51b8164a6c4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGFJTIwY2hhaXxlbnwwfHx8fDE3NjE4MTQ3NzV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "masala chai"
+    },
+    {
+      "id": "food-chai-ginger",
+      "description": "A glass of ginger tea with a slice of lemon.",
+      "imageUrl": "https://images.unsplash.com/photo-1549928312-7ffee7393430?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaW5nZXIlMjB0ZWF8ZW58MHx8fHwxNzYxODE0NzgyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "ginger tea"
+    },
+    {
+      "id": "food-chai-cardamom",
+      "description": "A cup of creamy cardamom tea in a rustic setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1600885234241-1653835693b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkYW1vbSUyMHRlYXxlbnwwfHx8fDE3NjE4MTQ3ODJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "cardamom tea"
+    },
+    {
+      "id": "restaurant-momo-1",
+      "description": "A cozy restaurant specializing in Himalayan food.",
+      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaW1hbGF5YW4lMjByZXN0YXVyYW50fGVufDB8fHx8MTc2MTgxNDc4Mnww&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "himalayan restaurant"
     },
     {
-      "id": "food-momos-1",
-      "description": "A plate of steamed dumplings (momos)",
-      "imageUrl": "https://images.unsplash.com/photo-1668313493863-4b0805c5332c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb21vcyUyMGR1bXBsaW5nc3xlbnwwfHx8fDE3NjE4MTI4MTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "steamed momos"
+      "id": "food-momo-chicken",
+      "description": "A plate of steamed chicken momos with a dipping sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1668313493863-4b0805c5332c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwbW9tb3N8ZW58MHx8fHwxNzYxODE0NzgyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "chicken momos"
     },
     {
-      "id": "food-tea-1",
-      "description": "A cup of hot masala chai",
-      "imageUrl": "https://images.unsplash.com/photo-1563805211993-9031c6a307c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGFJTIwY2hhaXxlbnwwfHx8fDE3NjE4MTI4MTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "masala chai"
+      "id": "food-momo-veg",
+      "description": "Crispy fried vegetable dumplings.",
+      "imageUrl": "https://images.unsplash.com/photo-1645474932375-35759754f9d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdldGFibGUlMjBtb21vc3xlbnwwfHx8fDE3NjE4MTQ3ODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "vegetable momos"
+    },
+    {
+      "id": "food-momo-paneer",
+      "description": "A serving of steamed paneer (cottage cheese) momos.",
+      "imageUrl": "https://images.unsplash.com/photo-1640951939598-a3a4164b35c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYW5lZXIlMjBtb21vc3xlbnwwfHx8fDE3NjE4MTQ3ODN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "paneer momos"
     }
   ]
 }
