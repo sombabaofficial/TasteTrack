@@ -178,7 +178,7 @@ export const restaurants: Restaurant[] = [
         name: 'Pad Thai',
         description: 'Stir-fried rice noodles with shrimp, tofu, peanuts, and lime.',
         price: 13.99,
-        imageUrl: getImage('food-pad-thai'),
+        imageUrl: 'https://images.unsplash.com/photo-1569718212165-fb692659b93b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib=rb-4.0.3&q=80&w=1080',
         imageHint: 'pad thai',
       },
       {
@@ -186,7 +186,7 @@ export const restaurants: Restaurant[] = [
         name: 'Green Curry',
         description: 'Spicy green curry with chicken, bamboo shoots, and basil.',
         price: 14.50,
-        imageUrl: getImage('food-green-curry'),
+        imageUrl: 'https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080',
         imageHint: 'thai green curry',
       },
     ],
@@ -197,7 +197,7 @@ export const restaurants: Restaurant[] = [
     categories: ['Tea', 'Café'],
     rating: 4.9,
     deliveryTime: 10,
-    imageUrl: getImage('restaurant-tea-1'),
+    imageUrl: 'https://images.unsplash.com/photo-1582317319374-27993d014b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWEpJTIwc2hvcHxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib=rb-4.0.3&q=80&w=1080',
     imageHint: 'tea shop',
     menu: [
       {
@@ -205,7 +205,7 @@ export const restaurants: Restaurant[] = [
         name: 'Masala Chai',
         description: 'Aromatic and spicy tea, brewed with a mix of Indian spices and milk.',
         price: 3.50,
-        imageUrl: getImage('food-masala-chai'),
+        imageUrl: 'https://images.unsplash.com/photo-1567880322453-c6492b2d97c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MjQyNjEwNXww&ixlib=rb-4.0.3&q=80&w=1080',
         imageHint: 'masala chai',
       },
       {
@@ -213,7 +213,7 @@ export const restaurants: Restaurant[] = [
         name: 'Japanese Green Tea',
         description: 'A refreshing and healthy classic, served hot.',
         price: 3.00,
-        imageUrl: getImage('food-green-tea'),
+        imageUrl: 'https://images.unsplash.com/photo-1627894017333-1490c42735d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMHRlYXxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib=rb-4.0.3&q=80&w=1080',
         imageHint: 'green tea',
       },
     ],

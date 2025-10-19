@@ -37,12 +37,6 @@
       "imageHint": "thai restaurant"
     },
     {
-      "id": "restaurant-tea-1",
-      "description": "A bright and modern tea house interior",
-      "imageUrl": "https://images.unsplash.com/photo-1582317319374-27993d014b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWEpJTIwc2hvcHxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "tea shop"
-    },
-    {
       "id": "food-pizza-margherita",
       "description": "A classic Margherita pizza with fresh basil",
       "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib=rb-4.0.3&q=80&w=1080",
@@ -69,7 +63,7 @@
     {
       "id": "food-cheeseburger",
       "description": "A juicy cheeseburger with fries",
-      "imageUrl": "https://images.unsplash.com/photo-1586540480250-e3a0717298b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2VidXJnZXIlMjBmcmllc3xlbnwwfHx8fDE3NjA3NDQ4MDd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1586540480250-e3a0717298b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2VidXJnZXIlMjBmcmllc3xlbnwwfHx8fDE3NjA3NDQ4MDd8MA&ixlibrb-4.0.3&q=80&w=1080",
       "imageHint": "cheeseburger fries"
     },
     {
@@ -93,13 +87,13 @@
     {
       "id": "food-croissant",
       "description": "A flaky butter croissant",
-      "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "butter croissant"
     },
     {
       "id": "food-latte",
       "description": "A cup of coffee with latte art",
-      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "coffee latte"
     },
     {
@@ -111,25 +105,13 @@
     {
       "id": "food-green-curry",
       "description": "A rich and aromatic bowl of Thai green curry with chicken and vegetables",
-      "imageUrl": "https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "thai green curry"
-    },
-    {
-      "id": "food-masala-chai",
-      "description": "A steaming cup of traditional Indian masala chai",
-      "imageUrl": "https://images.unsplash.com/photo-1567880322453-c6492b2d97c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MjQyNjEwNXww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "masala chai"
-    },
-    {
-      "id": "food-green-tea",
-      "description": "A clear cup of healthy green tea with leaves",
-      "imageUrl": "https://images.unsplash.com/photo-1627894017333-1490c42735d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMHRlYXxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "green tea"
     },
     {
       "id": "user-avatar-1",
       "description": "Avatar for a user",
-      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "person portrait"
     }
   ]
