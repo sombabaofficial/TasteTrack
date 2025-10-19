@@ -191,4 +191,31 @@ export const restaurants: Restaurant[] = [
       },
     ],
   },
+  {
+    id: 'tea-center',
+    name: 'Tea Center',
+    categories: ['Tea', 'Café'],
+    rating: 4.9,
+    deliveryTime: 10,
+    imageUrl: getImage('restaurant-tea-1'),
+    imageHint: 'tea shop',
+    menu: [
+      {
+        id: 'masala-chai',
+        name: 'Masala Chai',
+        description: 'Aromatic and spicy tea, brewed with a mix of Indian spices and milk.',
+        price: 3.50,
+        imageUrl: getImage('food-masala-chai'),
+        imageHint: 'masala chai',
+      },
+      {
+        id: 'green-tea',
+        name: 'Japanese Green Tea',
+        description: 'A refreshing and healthy classic, served hot.',
+        price: 3.00,
+        imageUrl: getImage('food-green-tea'),
+        imageHint: 'green tea',
+      },
+    ],
+  },
 ];
