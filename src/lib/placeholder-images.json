@@ -27,7 +27,7 @@
     {
       "id": "restaurant-cafe-1",
       "description": "A cozy cafe with pastries and coffee",
-      "imageUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3p5JTIwY2FmZXxlbnwwfHx8fDE3NjEwMTE2NTh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3p5JTIwY2FmZXxlbnwwfHx8fDE3NjEwMTE2NTh8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "cozy cafe"
     },
     {
@@ -39,25 +39,25 @@
     {
       "id": "food-pizza-margherita",
       "description": "A classic Margherita pizza with fresh basil",
-      "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwNzM1OTMzfDA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "margherita pizza"
     },
     {
       "id": "food-pizza-pepperoni",
       "description": "A pepperoni pizza with melted cheese",
-      "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3NjA3MzU5MzN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXBwZXJvbmklMjBwaXp6YXxlbnwwfHx8fDE3NjA3MzU5MzN8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "pepperoni pizza"
     },
     {
       "id": "food-sushi-roll",
       "description": "A platter of assorted sushi rolls",
-      "imageUrl": "https://images.unsplash.com/photo-1582450871972-ab5ca641643d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHJvbGxzfGVufDB8fHx8MTc2MDc0NDA5NXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582450871972-ab5ca641643d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHJvbGxzfGVufDB8fHx8MTc2MDc0NDA5NXww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "sushi rolls"
     },
     {
       "id": "food-sashimi",
       "description": "Fresh salmon sashimi slices",
-      "imageUrl": "https://images.unsplash.com/photo-1633478107585-a8447cd61135?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYWxtb24lMjBzYXNoaW1pfGVufDB8fHx8MTc2MDgwMjAzMHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1633478107585-a8447cd61135?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYWxtb24lMjBzYXNoaW1pfGVufDB8fHx8MTc2MDgwMjAzMHww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "salmon sashimi"
     },
     {
@@ -75,43 +75,43 @@
     {
       "id": "food-butter-chicken",
       "description": "Creamy Indian butter chicken with naan bread",
-      "imageUrl": "https://images.unsplash.com/photo-1714799263303-29e7d638578a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXR0ZXIlMjBjaGlja2VufGVufDB8fHx8MTc2MDc3MjUxNHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1714799263303-29e7d638578a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXR0ZXIlMjBjaGlja2VufGVufDB8fHx8MTc2MDc3MjUxNHww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "butter chicken"
     },
     {
       "id": "food-samosa",
       "description": "Crispy vegetable samosas with chutney",
-      "imageUrl": "https://images.unsplash.com/photo-1549223672-c262a3763aab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWdldGFibGUlMjBzYW1vc2FzfGVufDB8fHx8MTc2MDgwMjAyOXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549223672-c262a3763aab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWdldGFibGUlMjBzYW1vc2FzfGVufDB8fHx8MTc2MDgwMjAyOXww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "vegetable samosas"
     },
     {
       "id": "food-croissant",
       "description": "A flaky butter croissant",
-      "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1713274789534-5a1c93024964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzYwODAyMDI5fDA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "butter croissant"
     },
     {
       "id": "food-latte",
       "description": "A cup of coffee with latte art",
-      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjA3NTIxMjd8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "coffee latte"
     },
     {
       "id": "food-pad-thai",
       "description": "A vibrant bowl of pad thai noodles with shrimp and lime",
-      "imageUrl": "https://images.unsplash.com/photo-1569718212165-fb692659b93b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-fb692659b93b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "pad thai"
     },
     {
       "id": "food-green-curry",
       "description": "A rich and aromatic bowl of Thai green curry with chicken and vegetables",
-      "imageUrl": "https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "thai green curry"
     },
     {
       "id": "user-avatar-1",
       "description": "Avatar for a user",
-      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA3MzA4MTF8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
@@ -123,13 +123,13 @@
     {
       "id": "food-masala-chai",
       "description": "A steaming cup of masala chai in a traditional glass",
-      "imageUrl": "https://images.unsplash.com/photo-1567880322453-c6492b2d97c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MjQyNjEwNXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1567880322453-c6492b2d97c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2MjQyNjEwNXww&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "masala chai"
     },
     {
       "id": "food-green-tea",
       "description": "A delicate glass cup of Japanese green tea",
-      "imageUrl": "https://images.unsplash.com/photo-1627894017333-1490c42735d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMHRlYXxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627894017333-1490c42735d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMHRlYXxlbnwwfHx8fDE3NjI0MjYxMDV8MA&ixlib-rb-4.0.3&q=80&w=1080",
       "imageHint": "green tea"
     }
   ]
