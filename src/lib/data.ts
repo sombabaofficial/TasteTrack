@@ -1,3 +1,4 @@
+
 import type { Restaurant, Category } from '@/lib/types';
 import { Pizza, Fish, Soup, VenetianMask, UtensilsCrossed, Coffee, Leaf, Salad, Utensils } from 'lucide-react';
 import { PlaceHolderImages } from './placeholder-images';
@@ -261,3 +262,5 @@ export const restaurants: Restaurant[] = [
     ],
   },
 ];
+
+    
