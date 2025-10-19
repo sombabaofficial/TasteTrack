@@ -99,13 +99,13 @@
     {
       "id": "food-pad-thai",
       "description": "A bowl of pad thai noodles with shrimp",
-      "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf87d129f11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MDk4NjE4M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf87d129f11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "pad thai"
     },
     {
       "id": "food-green-curry",
       "description": "A bowl of spicy Thai green curry",
-      "imageUrl": "https://images.unsplash.com/photo-1626082933996-78b1d34f0e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjA5ODYxODN8MA&ixlibrb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1626082933996-78b1d34f0e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "thai green curry"
     },
     {
