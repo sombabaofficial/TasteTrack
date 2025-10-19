@@ -98,14 +98,14 @@
     },
     {
       "id": "food-pad-thai",
-      "description": "A bowl of pad thai noodles with shrimp",
-      "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf87d129f11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "description": "A vibrant bowl of pad thai noodles with shrimp and lime",
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-fb692659b93b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2MjI0NzU0OHww&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "pad thai"
     },
     {
       "id": "food-green-curry",
-      "description": "A bowl of spicy Thai green curry",
-      "imageUrl": "https://images.unsplash.com/photo-1626082933996-78b1d34f0e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "description": "A rich and aromatic bowl of Thai green curry with chicken and vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1572455885603-c15c2f37c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZ3JlZW4lMjBjdXJyeXxlbnwwfHx8fDE3NjIyNDc1NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "thai green curry"
     },
     {
